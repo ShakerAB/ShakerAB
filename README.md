@@ -1,4 +1,4 @@
-### Hi, I'm Shaker Ass'ad
+### Shaker Ass'ad
 
 PhD candidate in Electrical Engineering at King Fahd University of Petroleum & Minerals (KFUPM), Saudi Arabia. Background in energy engineering, with 7+ MW of solar PV projects delivered.
 
